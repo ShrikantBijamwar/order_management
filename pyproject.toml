@@ -3,7 +3,7 @@ name = "order_management"
 authors = [
     { name = "shrikant", email = "shrikantshri95@gmail.com"}
 ]
-description = "Order by Sales"
+description = "Order By Sale"
 requires-python = ">=3.10"
 readme = "README.md"
 dynamic = ["version"]

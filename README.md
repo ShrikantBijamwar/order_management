@@ -1,6 +1,6 @@
 ### Order Management
 
-Order by Sales
+Order By Sale
 
 ### Installation
 

@@ -1,7 +1,7 @@
 app_name = "order_management"
 app_title = "Order Management"
 app_publisher = "shrikant"
-app_description = "Order by Sales"
+app_description = "Order By Sale"
 app_email = "shrikantshri95@gmail.com"
 app_license = "mit"
 
